@@ -5,6 +5,8 @@ Page en cours de construction
 
 # Intégration des indices acoustiques
 
+La reconnaissance des phonèmes s'appuie sur le mécanisme de perception catégorielle pour subdiviser l'espace acoustique en régions correspondant aux différentes voyelles et consonnes. Néanmoins, si ces régions se superposent largement, le processus de classification est voué à l'échec. Effectivement, notre exploration de spectrogrammes de nombreux enregistrements de parole (phonétique acoustique) a mis en lumière un **manque d'invariance** flagrant, par exemple lorsque les voyelles sont représentées en fonction de leurs formants F1 et F2
+
 On a vu (cours 3) que la perception d’attributs perceptifs simples repose surla combinaison plusieurs indices.
 la sonie d’un son complexe est une somme des sonies mesurées indépendamment par chaque filtre auditif
 la hauteur d’un son dépend de sa fondamentale, des harmoniques, et de la périodicité

@@ -5,15 +5,16 @@ Page en cours de construction
 
 # Intégration des indices acoustiques
 
-La reconnaissance des phonèmes s'appuie sur le mécanisme de perception catégorielle pour subdiviser l'espace acoustique en régions correspondant aux différentes voyelles et consonnes. Néanmoins, si ces régions se superposent largement, le processus de classification est voué à l'échec. Effectivement, notre exploration de spectrogrammes de nombreux enregistrements de parole (phonétique acoustique) a mis en lumière un **manque d'invariance** flagrant, par exemple lorsque les voyelles sont représentées en fonction de leurs formants F1 et F2
+La reconnaissance des phonèmes repose sur le mécanisme de perception catégorielle qui subdivise l'espace acoustique en régions correspondant aux différentes voyelles et consonnes. Néanmoins, si ces régions se superposent largement, le processus de classification est voué à l'échec. De fait, notre exploration des spectrogrammes de nombreux enregistrements de parole (phonétique acoustique) a mis en lumière un **manque d'invariance** flagrant, par exemple lorsque les voyelles sont représentées en fonction de leurs formants F1 et F2. Dès lors, une question se pose : qu'est-ce qui permet à notre cerveau de décoder sans effort des sons de parole pourtant si variables ?
 
-On a vu (cours 3) que la perception d’attributs perceptifs simples repose surla combinaison plusieurs indices.
-la sonie d’un son complexe est une somme des sonies mesurées indépendamment par chaque filtre auditif
-la hauteur d’un son dépend de sa fondamentale, des harmoniques, et de la périodicité
-La localisation combine ITD, ILD, filtrage par le pavillon, direct/reflection ratio, loudness…
-En va-t-il de même pour la perception des phonèmes ?
+On a vu au chapitre 3 que la perception d’attributs perceptifs simples repose sur l'intégration d'indices, c'est à dire la combinaison de différentes informations en un seul et même percept. Ainsi, la sonie d'un son complexe correspond à la somme des sonies mesurées indépendamment par chaque filtre auditif ; la hauteur d'un son dépend à la fois de sa fréquence fondamentale, de ses harmoniques, et de sa périodicité ; sa localisation spatiale, quant à elle, combine ITD, ILD, filtrage par le pavillon de l'oreille, etc... On peut donc légitimement se demander si la perception des phonèmes obéit au même principe.
+
+Un premier élément, vu dans la partie précédente, suggère que la réponse est positive. Les expériences par filtrage passe-haut et passe-bas nous ont permis d'identifier la zone autour de 1500 Hz (correspondant au formant F2) comme essentielle pour la compréhension de "ba". Néanmoins, si l'on regarde de plus près la 
+({numref}`LiMenonAllen1.png`), on s'aperçoit que l'intelligibilité ne suit pas un profil
 
 ## Approche par gating
+
+En 1987, Paul Warren et William Marslen-Wilson réalisèrent une approche
 
 [Warren & Marslen-Wilson, 1987]
 

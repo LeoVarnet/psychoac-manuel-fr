@@ -17,13 +17,13 @@ Fletcher poursuivit méthodiquement cette approche, montrant tout d'abord que le
 
 *e = e_PB x e_PH*
 
-Il généralisa ensuite cette formule à des signaux filtrés dans 20 bandes de fréquence disjointes : 
+Il généralisa ensuite cette formule à des signaux filtrés dans 20 bandes de fréquence disjointes, b1 à b20 : 
 
-*e = e_1 x e_2 x ... e_20*
+*e = e_b1 x e_b2 x ... e_b20*
 
-Finalement, Fletcher montra qu'il était possible de définir ces 20 bandes de fréquences de façon à ce qu'elles contribuent de façon égale (e_1 = e_2 = ... e_20) en suivant l'échelle ERB (chapitre 3), c'est-à-dire essentiellement en identifiant chaque bande à un filtre du modèle par banc de gammatones. 
+Ceci suggère que les bandes sont traitées de façon indépendantes par le système auditif, qui extrait en parallèle les indices acoustiques contenus dans chacune, puis les combine pour identifier la syllabe.
 
-Ceci suggère que les 20 bandes sont traitées de façon indépendantes par le système auditif, qui extrait en parallèle les indices acoustiques contenus dans chaque bande puis les combine pour identifier la syllabe.
+Finalement, Fletcher montra qu'il est possible de définir ces 20 bandes de fréquences de façon à ce qu'elles contribuent de façon égale à la compréhension (*e_b1 = e_b2 = ... e_b20*) en suivant l'échelle ERB (chapitre 3). Ainsi notre modèle du système périphérique n'est-il pas uniquement informatif pour la perception des attributs auditifs, mais également pour la compréhension des sons de parole. De la même façon que la sonie d'un son complexe est calculée comme la somme des sonies dans chaque bande critique, l'identification des phonèmes procède par intégration des indices acoustiques détectés dans chaque bande critique.
 
 ## Approche par gating
 

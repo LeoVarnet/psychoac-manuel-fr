@@ -490,6 +490,7 @@
             </div>
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#approche-par-filtrage-ii">Approche par filtrage, II</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#approche-par-gating">Approche par gating</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#images-de-classification-auditives">Images de Classification Auditives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#perception-multimodale">Perception multimodale</a></li>
@@ -512,8 +513,16 @@
 <h1>Intégration des indices acoustiques<a class="headerlink" href="#integration-des-indices-acoustiques" title="Link to this heading">#</a></h1>
 <p>La reconnaissance des phonèmes repose sur le mécanisme de perception catégorielle qui subdivise l’espace acoustique en régions correspondant aux différentes voyelles et consonnes. Néanmoins, si ces régions se superposent largement, le processus de classification est voué à l’échec. De fait, notre exploration des spectrogrammes de nombreux enregistrements de parole (phonétique acoustique) a mis en lumière un <strong>manque d’invariance</strong> flagrant, par exemple lorsque les voyelles sont représentées en fonction de leurs formants F1 et F2. Dès lors, une question se pose : qu’est-ce qui permet à notre cerveau de décoder sans effort des sons de parole pourtant si variables ?</p>
 <p>On a vu au chapitre 3 que la perception d’attributs perceptifs simples repose sur l’intégration d’indices, c’est à dire la combinaison de différentes informations en un seul et même percept. Ainsi, la sonie d’un son complexe correspond à la somme des sonies mesurées indépendamment par chaque filtre auditif ; la hauteur d’un son dépend à la fois de sa fréquence fondamentale, de ses harmoniques, et de sa périodicité ; sa localisation spatiale, quant à elle, combine ITD, ILD, filtrage par le pavillon de l’oreille, etc… On peut donc légitimement se demander si la perception des phonèmes obéit au même principe.</p>
-<p>Un premier élément, vu dans la partie précédente, suggère que la réponse est positive. Les expériences par filtrage passe-haut et passe-bas nous ont permis d’identifier la zone autour de 1500 Hz (correspondant au formant F2) comme essentielle pour la compréhension de “ba”. Néanmoins, si l’on regarde de plus près la
-(<a class="reference internal" href="Phonetique_experimentale.html#limenonallen1-png"><span class="std std-numref">Fig. 100</span></a>), on s’aperçoit que l’intelligibilité ne suit pas un profil</p>
+<section id="approche-par-filtrage-ii">
+<h2>Approche par filtrage, II<a class="headerlink" href="#approche-par-filtrage-ii" title="Link to this heading">#</a></h2>
+<p>Nous avons rencontré un premier élément de réponse dans la partie précédente. Les expériences par filtrage passe-haut et passe-bas nous ont permis de montrer que la zone autour de 1500 Hz (correspondant au formant F2) joue un rôle essentiel dans la compréhension de “ba” car l’intelligibilité chute rapidement lorsque cette région fréquentielle est supprimée par filtrage passe-haut ou passe-bas. Néanmoins, un examen plus attentif de la (<a class="reference internal" href="Phonetique_experimentale.html#limenonallen1-png"><span class="std std-numref">Fig. 100</span></a>) indique que l’intelligibilité ne suit pas un profil “tout ou rien” : la syllabe “ba” demeure identifiable avec des scores d’environ 20% (c’est-à-dire supérieurs au hasard) lorsque toutes les fréquences supérieures à 1100 Hz sont supprimées (filtrage passe-bas à 1100 Hz), ou lorsque toutes les fréquences inférieures à 2000 Hz sont supprimées (filtrage passe-haut à 2000 Hz). Or ces deux signaux filtrés passe-haut ou passe-bas ne partagent aucune fréquence commune. Ceci suggère qu’il existe au moins deux indices redondants permettant à notre cerveau de reconnaître la syllabe “ba”, l’un en dessous de 1100 Hz, l’autre au dessus de 2000 Hz.</p>
+<p>Fletcher poursuivit méthodiquement cette approche, montrant tout d’abord qu’il était possible de prédire simplement le pourcentage d’erreurs d’identification <em>e</em> d’un enregistrement de syllabe à partir du taux d’erreurs <em>e_PB</em> obtenu pour ce signal filtré en dessous d’une fréquence quelconque fc et du taux d’erreurs <em>e_PH</em> pour un filtrage au dessus de cette même fréquence fc : le taux d’erreur total est simplement le produit des taux d’erreurs pour les signaux basse-fréquence et haute fréquence, quel que soit la fréquence fc, soit</p>
+<p><em>e = e_PB x e_PH</em></p>
+<p>Il généralisa ensuite cette formule à des signaux filtrés dans 20 bandes de fréquence disjointes :</p>
+<p><em>e = e_1 x e_2 x … e_20</em></p>
+<p>Finalement, Fletcher montra qu’il était possible de définir ces 20 bandes de fréquences de façon à ce qu’elles contribuent de façon égale (e_1 = e_2 = … e_20) en suivant l’échelle ERB (chapitre 3), c’est-à-dire essentiellement en identifiant chaque bande à un filtre du modèle par banc de gammatones.</p>
+<p>Ceci suggère que les 20 bandes sont traitées de façon indépendantes par le système auditif, qui extrait en parallèle les indices acoustiques contenus dans chaque bande puis les combine pour identifier la syllabe.</p>
+</section>
 <section id="approche-par-gating">
 <h2>Approche par gating<a class="headerlink" href="#approche-par-gating" title="Link to this heading">#</a></h2>
 <p>En 1987, Paul Warren et William Marslen-Wilson réalisèrent une approche</p>
@@ -661,6 +670,7 @@ Pas de dimension ni de paradigme</p>
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#approche-par-filtrage-ii">Approche par filtrage, II</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#approche-par-gating">Approche par gating</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#images-de-classification-auditives">Images de Classification Auditives</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#perception-multimodale">Perception multimodale</a></li>

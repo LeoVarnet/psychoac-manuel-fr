@@ -9,8 +9,21 @@ La reconnaissance des phonèmes repose sur le mécanisme de perception catégori
 
 On a vu au chapitre 3 que la perception d’attributs perceptifs simples repose sur l'intégration d'indices, c'est à dire la combinaison de différentes informations en un seul et même percept. Ainsi, la sonie d'un son complexe correspond à la somme des sonies mesurées indépendamment par chaque filtre auditif ; la hauteur d'un son dépend à la fois de sa fréquence fondamentale, de ses harmoniques, et de sa périodicité ; sa localisation spatiale, quant à elle, combine ITD, ILD, filtrage par le pavillon de l'oreille, etc... On peut donc légitimement se demander si la perception des phonèmes obéit au même principe.
 
-Un premier élément, vu dans la partie précédente, suggère que la réponse est positive. Les expériences par filtrage passe-haut et passe-bas nous ont permis d'identifier la zone autour de 1500 Hz (correspondant au formant F2) comme essentielle pour la compréhension de "ba". Néanmoins, si l'on regarde de plus près la 
-({numref}`LiMenonAllen1.png`), on s'aperçoit que l'intelligibilité ne suit pas un profil
+## Approche par filtrage, II 
+
+Nous avons rencontré un premier élément de réponse dans la partie précédente. Les expériences par filtrage passe-haut et passe-bas nous ont permis de montrer que la zone autour de 1500 Hz (correspondant au formant F2) joue un rôle essentiel dans la compréhension de "ba" car l'intelligibilité chute rapidement lorsque cette région fréquentielle est supprimée par filtrage passe-haut ou passe-bas. Néanmoins, un examen plus attentif de la ({numref}`LiMenonAllen1.png`) indique que l'intelligibilité ne suit pas un profil "tout ou rien" : la syllabe "ba" demeure identifiable avec des scores d'environ 20% (c'est-à-dire supérieurs au hasard) lorsque toutes les fréquences supérieures à 1100 Hz sont supprimées (filtrage passe-bas à 1100 Hz), ou lorsque toutes les fréquences inférieures à 2000 Hz sont supprimées (filtrage passe-haut à 2000 Hz). Or ces deux signaux filtrés passe-haut ou passe-bas ne partagent aucune fréquence commune. Ceci suggère qu'il existe au moins deux indices redondants permettant à notre cerveau de reconnaître la syllabe "ba", l'un en dessous de 1100 Hz, l'autre au dessus de 2000 Hz.
+
+Fletcher poursuivit méthodiquement cette approche, montrant tout d'abord qu'il était possible de prédire simplement le pourcentage d'erreurs d'identification *e* d'un enregistrement de syllabe à partir du taux d'erreurs *e_PB* obtenu pour ce signal filtré en dessous d'une fréquence quelconque fc et du taux d'erreurs *e_PH* pour un filtrage au dessus de cette même fréquence fc : le taux d'erreur total est simplement le produit des taux d'erreurs pour les signaux basse-fréquence et haute fréquence, quel que soit la fréquence fc, soit
+
+*e = e_PB x e_PH*
+
+Il généralisa ensuite cette formule à des signaux filtrés dans 20 bandes de fréquence disjointes : 
+
+*e = e_1 x e_2 x ... e_20*
+
+Finalement, Fletcher montra qu'il était possible de définir ces 20 bandes de fréquences de façon à ce qu'elles contribuent de façon égale (e_1 = e_2 = ... e_20) en suivant l'échelle ERB (chapitre 3), c'est-à-dire essentiellement en identifiant chaque bande à un filtre du modèle par banc de gammatones. 
+
+Ceci suggère que les 20 bandes sont traitées de façon indépendantes par le système auditif, qui extrait en parallèle les indices acoustiques contenus dans chaque bande puis les combine pour identifier la syllabe.
 
 ## Approche par gating
 

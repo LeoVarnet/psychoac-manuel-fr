@@ -23,11 +23,11 @@ Il généralisa ensuite cette formule à des signaux filtrés dans 20 bandes de 
 
 Ceci suggère que les bandes sont traitées de façon indépendantes par le système auditif, qui extrait en parallèle les indices acoustiques contenus dans chacune, puis les combine pour identifier la syllabe.
 
-Finalement, Fletcher montra qu'il est possible de définir ces 20 bandes de fréquences de façon à ce qu'elles contribuent de façon égale à la compréhension (*e_b1 = e_b2 = ... e_b20*) en suivant l'échelle ERB (chapitre 3). Ainsi notre modèle du système périphérique n'est-il pas uniquement informatif pour la perception des attributs auditifs, mais également pour la compréhension des sons de parole. De la même façon que la sonie d'un son complexe est calculée comme la somme des sonies dans chaque bande critique, l'identification des phonèmes procède par intégration des indices acoustiques détectés dans chaque bande critique.
+Finalement, Fletcher montra qu'il est possible de définir ces 20 bandes de fréquences de façon à ce qu'elles contribuent de façon égale à la compréhension (*e_b1 = e_b2 = ... e_b20*) en suivant l'échelle ERB (chapitre 3). Ainsi notre modèle du système périphérique n'est-il pas uniquement informatif pour la perception des attributs auditifs, mais également pour la compréhension des sons de parole. De la même façon que la sonie d'un son complexe est calculée comme la somme des sonies dans chaque bande critique, l'identification des phonèmes procède par intégration des indices acoustiques détectés dans chaque bande critique. Nous examinerons plus loin l'identité de ces indices.
 
-## Approche par gating
+## Approche par *gating*
 
-En 1987, Paul Warren et William Marslen-Wilson réalisèrent une approche
+Les indices acoustiques redondants se distribuent sur différentes bandes de frequence, mais également sur différents segments temporels. En 1987, Paul Warren et William Marslen-Wilson mirent en évidence ce phénomène au moyen d'une approche appelée*gating*
 
 [Warren & Marslen-Wilson, 1987]
 

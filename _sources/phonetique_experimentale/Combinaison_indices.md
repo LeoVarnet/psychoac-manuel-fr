@@ -27,7 +27,9 @@ Finalement, Fletcher montra qu'il est possible de définir ces 20 bandes de fré
 
 ## Approche par *gating*
 
-Les indices acoustiques redondants se distribuent sur différentes bandes de frequence, mais également sur différents segments temporels. En 1987, Paul Warren et William Marslen-Wilson mirent en évidence ce phénomène au moyen d'une approche appelée*gating*
+Les indices acoustiques redondants se distribuent sur différentes bandes de frequence, mais également sur différents segments temporels. En 1987, Paul Warren et William Marslen-Wilson mirent en évidence ce phénomène au moyen d'une approche appelée *gating*. 
+
+L'expérience consiste à faire écouter seulement certains segments des sons de parole. Les deux chercheurs choisirent une paire de mots différant uniquement par leur consonne finale 
 
 [Warren & Marslen-Wilson, 1987]
 
